@@ -161,6 +161,11 @@ tunePSplines <- function(ContData, NIG.a, NIG.b, nseg, pord, bdeg, Trial.Lambda,
     Imetrics$covratio<- 1/(((((N-df-1)/(N-df))+((Imetrics$standresid^2)/(N-df)))^df)*(1-Imetrics$leverage))
     ImetricsByWellSummary<-aggregate(cd~Constituent+WellName,Imetrics,mean)
     ImetricsByWellSummary<-ImetricsByWellSummary[order(ImetricsByWellSummary$cd,decreasing = F),]
+    ImetricsByWellSummary$cd<-aggregate(cd~Constituent+WellName,Imetrics,mean)
+    ImetricsByWellSummary$covratio<-aggregate(covratio~Constituent+WellName,Imetrics,mean)
+    ImetricsByWellSummary$standresid<-aggregate(standresid~Constituent+WellName,Imetrics,mean)
+    ImetricsByWellSummary$residual<-aggregate(residual~Constituent+WellName,Imetrics,mean)
+    ImetricsByWellSummary$leverage<-aggregate(leverage~Constituent+WellName,Imetrics,mean)
   }
   
   

@@ -34,8 +34,10 @@ GWSDAT_Options[['ShapeFileNames']] <- NULL
 
 # 'Basic Example'
 GWSDAT_Options[['SiteName']] <- 'Basic Example'
-GWSDAT_Options[['WellDataFilename']]   <- 'D:/1_Arbeit/1_GWSDAT/3_Shiny_Dev/GWSDAT/data/BasicExample_WellData.csv'
-GWSDAT_Options[['WellCoordsFilename']] <- 'D:/1_Arbeit/1_GWSDAT/3_Shiny_Dev/GWSDAT/data/BasicExample_WellCoords.csv'
+#GWSDAT_Options[['WellDataFilename']]   <- '/home/csaunders/code/R/GWSDAT/data/BasicExample_WellData.csv'
+#GWSDAT_Options[['WellCoordsFilename']] <- '/home/csaunders/code/R/GWSDAT/data/BasicExample_WellCoords.csv'
+GWSDAT_Options[['WellDataFilename']]   <- '/home/csaunders/Desktop/data_full.csv'
+GWSDAT_Options[['WellCoordsFilename']] <- '/home/csaunders/Desktop/data_full.csv'
 
 # 'Comprehensive Example'
 #GWSDAT_Options[['SiteName']] <- 'Comprehensive Example'

@@ -39,7 +39,7 @@ uiSpatialImage <- function(csite, img_frmt) {
                                     #csite$Fitted.Data[[csite$ui_attr$solute_select_sp]]$Model.tune$best.model$Imetrics$Wellorder
                                     selectInput("sample_Omitted_Wells", "Select wells to be omitted from analysis", 
                                             choices = if(is.null(csite$Reduced.Fitted.Data)){
-                                              
+
                                                         if(!inherits(try(csite$Fitted.Data[[csite$ui_attr$solute_select_sp]]$Model.tune$best.model$Imetrics$Wellorder),"try-error")){
                                                             csite$Fitted.Data[[csite$ui_attr$solute_select_sp]]$Model.tune$best.model$Imetrics$Wellorder}
                                                         else{
@@ -53,7 +53,7 @@ uiSpatialImage <- function(csite, img_frmt) {
                                                         else{
                                                           csite$ui_attr$sample_loc_names
                                                         }
-                                                  
+                                                        
                                                         
                                                       },
                                             selected = csite$ui_attr$sample_Omitted_Wells_selected, multiple = TRUE, selectize = TRUE),
